@@ -1,0 +1,15 @@
+[build]
+  publish = "dist"
+  command = "bash build-netlify.sh"
+
+[[redirects]]
+  from = "/"
+  to = "/uzdoom.html"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cross-Origin-Opener-Policy = "same-origin"
+    Cross-Origin-Embedder-Policy = "require-corp"
+    Cross-Origin-Resource-Policy = "same-origin"
